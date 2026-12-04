@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+results/*.npz
+results/*.log
+.DS_Store
+results/figures/

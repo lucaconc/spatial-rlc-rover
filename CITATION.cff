@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Spatial Repetitive Learning Control for Path Following on Unknown Terrain - code and web app"
+authors:
+  - family-names: Carnevale
+    given-names: Daniele
+  - family-names: Consolini
+    given-names: Luca
+  - family-names: Laurini
+    given-names: Mattia
+  - family-names: Manca
+    given-names: Giorgio
+  - family-names: Verrelli
+    given-names: Cristiano Maria
+license: MIT
+preferred-citation:
+  type: article
+  title: "Spatial Repetitive Learning Control for Path Following on Unknown Terrain"
+  authors:
+    - family-names: Carnevale
+      given-names: Daniele
+    - family-names: Consolini
+      given-names: Luca
+    - family-names: Laurini
+      given-names: Mattia
+    - family-names: Manca
+      given-names: Giorgio
+    - family-names: Verrelli
+      given-names: Cristiano Maria
+  journal: "Systems & Control Letters (submitted)"
+  year: 2026
