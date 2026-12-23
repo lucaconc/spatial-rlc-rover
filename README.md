@@ -1,10 +1,14 @@
 # Spatial Repetitive Learning Control for Path Following on Unknown Terrain
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25558949.svg)](https://doi.org/10.5281/zenodo.25558949)
+
 Code, data and interactive web app for the paper
 
 > D. Carnevale, L. Consolini, M. Laurini, G. Manca, C. M. Verrelli,
 > *Spatial Repetitive Learning Control for Path Following on Unknown Terrain*,
 > submitted to Systems & Control Letters, 2026.
+
+Archived on Zenodo: [doi:10.5281/zenodo.25558949](https://doi.org/10.5281/zenodo.25558949) (release 1.0).
 
 **▶ [Open the interactive web app](https://lucaconc.github.io/spatial-rlc-rover/)** —
 three rovers on unknown terrain (spatial memory, time memory, feedback only), live checks of the theorem's

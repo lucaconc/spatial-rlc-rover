@@ -1,6 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
 title: "Spatial Repetitive Learning Control for Path Following on Unknown Terrain - code and web app"
+version: "1.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25558949"
+repository-code: "https://github.com/lucaconc/spatial-rlc-rover"
+url: "https://lucaconc.github.io/spatial-rlc-rover/"
+type: software
 authors:
   - family-names: Carnevale
     given-names: Daniele
